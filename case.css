@@ -225,6 +225,29 @@ section.case-section {
 .info-row:last-child { border-bottom: none; }
 .info-row dt { color: var(--text-muted); font-weight: 500; }
 .info-row dd { font-weight: 600; text-align: right; }
+.deliverables-section {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+}
+.deliverables-section h4 {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--ink);
+  flex-shrink: 0;
+  width: fit-content;
+}
+.deliverables-section .deliverable-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+}
 
 /* ── IPHONE CAROUSEL ── */
 .carousel-section {
@@ -370,7 +393,7 @@ section.case-section {
   justify-content: center;
 }
 
-/* ── GALLERY GRID (non-phone images) ── */
+/* ── GALLERY GRID── */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
