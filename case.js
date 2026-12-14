@@ -1,8 +1,6 @@
 // Shared script for project case-study pages.
 
-// ── MISSING IMAGE PLACEHOLDERS ───────────────────────────
-// Any project image whose file doesn't exist yet becomes a striped box
-// that shows the file path it expects. Add the file and it appears.
+
 document
   .querySelectorAll('.gallery-item img, .iphone-frame img, .instruction-step img')
   .forEach(img => {
