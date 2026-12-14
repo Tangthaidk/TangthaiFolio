@@ -507,9 +507,7 @@ section.case-section {
   outline-offset: 3px;
 }
 
-/* ── IMAGE PLACEHOLDER ──
-   Shown automatically when an image file is missing.
-   Drop a file with the shown name into the folder and it appears. */
+
 .img-placeholder {
   display: flex;
   align-items: center;
